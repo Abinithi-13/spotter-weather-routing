@@ -73,3 +73,5 @@ One weather call per unique ~3.5-mile grid cell (shared across routes, cached 15
 * OpenWeather precipitation is liquid-water equivalent, so snow rates may understate snowfall depth rates; thresholds are applied to the value as provided.
 * The heatmap uses risk-coloured circles along the corridor (Google's `HeatmapLayer` was removed from Maps JS in 2026).
 * Times display in the browser's timezone. Render's free tier sleeps when idle.
+
+## Live Link : https://spotter-weather-routing-lbz7.vercel.app/
